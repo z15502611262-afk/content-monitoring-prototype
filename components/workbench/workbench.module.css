@@ -1,0 +1,52 @@
+.shell { display: grid; gap: 22px; }
+.hero,.sidebar,.workspace { border: 1px solid var(--line); background: var(--panel); backdrop-filter: blur(14px); box-shadow: var(--shadow); }
+.hero { padding: 28px; border-radius: var(--radius-xl); }
+.heroHeader,.workspaceHeader,.toolbar,.reportToolbar,.reportIntro,.categoryTop,.contentHead,.dateTop,.reportCardHead,.settingHead,.rollupHead,.suggestionHead { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; }
+.eyebrow { margin: 0 0 10px; color: var(--brand); font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.heroHeader h1,.workspaceHeader h2,.sidebarHeader h2 { margin: 0; line-height: 1.04; }
+.heroHeader h1 { font-size: clamp(28px,4vw,42px); }
+.workspaceHeader h2,.sidebarHeader h2 { font-size: 24px; }
+.heroCopy,.workspaceCopy,.metricCard p,.toolbarHint,.dateCard p,.reportCard p,.summary,.creatorCard p,.infoList span,.contentMeta,.categoryCard p { color: var(--muted); line-height: 1.7; }
+.statusCard { min-width: 220px; padding: 18px 20px; border-radius: 18px; background: linear-gradient(160deg, rgba(24,106,72,.95), rgba(15,61,43,.92)); color: #f7f7f2; }
+.statusCard strong { display: block; margin: 10px 0; font-size: 22px; }
+.metricGrid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 16px; margin-top: 22px; }
+.metricCard,.contentCard,.reportDetail,.reportCard,.rollupCard,.settingBlock,.dateCard,.categoryCard { border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--bg-strong); }
+.metricCard { padding: 18px; }
+.metricCard strong { display: block; margin: 14px 0 8px; font-size: 34px; }
+.board { display: grid; grid-template-columns: 320px minmax(0,1fr); gap: 20px; }
+.sidebar,.workspace { padding: 22px; border-radius: var(--radius-xl); }
+.categoryList,.reportRail,.suggestionList,.creatorList { display: grid; gap: 12px; margin-top: 18px; }
+.categoryCard { padding: 18px; text-align: left; transition: transform .16s ease, border-color .16s ease, background .16s ease; }
+.categoryCardActive,.dateCardActive,.reportCardActive,.platformCardActive { border-color: rgba(24,106,72,.24); background: linear-gradient(180deg, rgba(24,106,72,.08), rgba(255,253,248,.96)); }
+.categoryMeta,.workspaceSummary { display: grid; gap: 8px; font-size: 13px; }
+.workspaceSummary { min-width: 240px; padding: 16px 18px; border-radius: 18px; background: rgba(24,106,72,.08); color: var(--brand); font-weight: 600; }
+.tabs,.pillRow,.chipRow,.tagRow { display: flex; flex-wrap: wrap; gap: 8px; }
+.tabs { margin: 22px 0 18px; overflow-x: auto; }
+.tab,.pill,.ghostButton { border: 1px solid var(--line); background: transparent; color: var(--text); }
+.tab,.pill { padding: 11px 16px; border-radius: 999px; white-space: nowrap; }
+.tabActive,.pillActive { border-color: transparent; background: linear-gradient(135deg, var(--brand), #0f5a3b); color: #fbfbf7; }
+.dateScroller { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(200px,1fr); gap: 14px; overflow-x: auto; padding-bottom: 4px; }
+.dateCard,.reportCard,.contentCard,.rollupCard,.reportDetail,.settingBlock { padding: 18px; text-align: left; }
+.dateMetrics { display: flex; gap: 12px; margin: 12px 0 8px; font-size: 13px; }
+.cardGrid,.rollupGrid,.settingsGrid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+.platformBadge,.heatBadge,.statusPill,.tag,.chip,.keywordChip { display: inline-flex; align-items: center; border-radius: 999px; font-size: 12px; font-weight: 600; }
+.platformBadge,.statusPill { padding: 7px 10px; background: var(--brand-soft); color: var(--brand); }
+.heatBadge { padding: 7px 10px; background: var(--accent-soft); color: #9e5d18; }
+.chip { padding: 7px 10px; background: rgba(23,35,29,.06); }
+.tag { padding: 6px 10px; background: rgba(24,106,72,.08); color: var(--brand); }
+.reportLayout { display: grid; grid-template-columns: 300px minmax(0,1fr); gap: 18px; }
+.sectionBlock + .sectionBlock { margin-top: 20px; }
+.pointList { margin: 0; padding-left: 18px; display: grid; gap: 10px; line-height: 1.7; }
+.suggestionCard { padding: 16px; border-radius: 18px; background: rgba(24,106,72,.05); border: 1px solid rgba(24,106,72,.08); }
+.suggestionCard p { margin: 10px 0 0; line-height: 1.7; }
+.infoList,.platformGrid,.chipWall { display: grid; gap: 12px; margin-top: 16px; }
+.infoList { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.infoList strong { display: block; margin-top: 8px; }
+.platformGrid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.platformCard,.creatorCard { display: flex; justify-content: space-between; gap: 10px; padding: 14px 16px; border-radius: 16px; background: rgba(23,35,29,.04); border: 1px solid transparent; }
+.keywordChip { width: fit-content; padding: 10px 14px; background: rgba(216,137,56,.1); color: #8e571b; }
+.ghostButton { padding: 8px 12px; border-radius: 999px; }
+.emptyState { padding: 28px; border-radius: var(--radius-lg); border: 1px dashed rgba(23,35,29,.14); color: var(--muted); text-align: center; }
+@media (max-width: 1180px) { .metricGrid,.cardGrid,.settingsGrid { grid-template-columns: repeat(2,minmax(0,1fr)); } .reportLayout { grid-template-columns: 1fr; } }
+@media (max-width: 1024px) { .board { grid-template-columns: 1fr; } .categoryList { grid-template-columns: repeat(2,minmax(0,1fr)); } .heroHeader,.workspaceHeader,.toolbar,.reportToolbar,.reportIntro { flex-direction: column; } }
+@media (max-width: 720px) { .hero,.sidebar,.workspace { padding: 16px; } .metricGrid,.cardGrid,.rollupGrid,.settingsGrid,.categoryList,.infoList,.platformGrid { grid-template-columns: 1fr; } .dateScroller { grid-auto-columns: 82%; } }
